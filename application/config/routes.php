@@ -58,3 +58,19 @@ $route['dashboard'] = 'dashboard';
 
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
+
+$route['karyawan'] = 'karyawan/index';
+$route['karyawan/tambah'] = 'karyawan/tambah';
+$route['karyawan/simpan'] = 'karyawan/simpan';
+$route['karyawan/edit/(:num)'] = 'karyawan/edit/$1';
+$route['karyawan/update/(:num)'] = 'karyawan/update/$1';
+$route['karyawan/nonaktifkan/(:num)'] = 'karyawan/nonaktifkan/$1';
+$route['karyawan/detail/(:num)'] = 'karyawan/detail/$1';
+$route['karyawan/aktifkan/(:num)'] = 'karyawan/aktifkan/$1';
+
+$route['barang'] = 'barang/index';
+$route['barang/tambah'] = 'barang/tambah';
+$route['barang/simpan'] = 'barang/simpan';
+$route['barang/detail/(:num)'] = 'barang/detail/$1';
+$route['barang/edit/(:num)'] = 'barang/edit/$1';
+$route['barang/update/(:num)'] = 'barang/update/$1';
